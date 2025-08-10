@@ -1,0 +1,87 @@
+Simulation started at time 0
+time: 5	 Matrix_a_in:'{x, x, x} 	 Matrix_b_in:'{x, x, x} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 15	 Matrix_a_in:'{x, x, x} 	 Matrix_b_in:'{x, x, x} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+Test case 1: 3x3 Matrix Multiplication executed
+time: 25	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 2} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 35	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 2} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 45	 Matrix_a_in:'{7, 5, 3} 	 Matrix_b_in:'{3, 5, 6} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 55	 Matrix_a_in:'{7, 5, 3} 	 Matrix_b_in:'{3, 5, 6} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 65	 Matrix_a_in:'{9, 0, 0} 	 Matrix_b_in:'{8, 0, 0} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 75	 Matrix_a_in:'{9, 0, 0} 	 Matrix_b_in:'{8, 0, 0} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 85	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 95	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{28, 38, 41} 	 valid_in: 0 	 valid_out: 1
+time: 105	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{64, 83, 95} 	 valid_in: 0 	 valid_out: 1
+time: 115	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 1
+time: 125	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+time: 135	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+time: 145	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+time: 155	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+time: 165	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+time: 175	 Matrix_a_in:'{0, 0, 1} 	 Matrix_b_in:'{0, 0, 1} 	 Matrix_c_out:'{100, 128, 149} 	 valid_in: 0 	 valid_out: 0
+
+Simulation started at time 0
+time: 5	 Matrix_a_in:'{x, x, x, x} 	 Matrix_b_in:'{x, x, x, x} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 15	 Matrix_a_in:'{x, x, x, x} 	 Matrix_b_in:'{x, x, x, x} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+Test case 2: 4x4 Matrix Multiplication executed
+time: 25	 Matrix_a_in:'{0, 0, 0, 1} 	 Matrix_b_in:'{0, 0, 0, 1} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 35	 Matrix_a_in:'{0, 0, 0, 1} 	 Matrix_b_in:'{0, 0, 0, 1} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 45	 Matrix_a_in:'{0, 9, 6, 3} 	 Matrix_b_in:'{0, 1, 1, 1} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 55	 Matrix_a_in:'{0, 9, 6, 3} 	 Matrix_b_in:'{0, 1, 1, 1} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 65	 Matrix_a_in:'{14, 11, 8, 0} 	 Matrix_b_in:'{1, 1, 1, 0} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 75	 Matrix_a_in:'{14, 11, 8, 0} 	 Matrix_b_in:'{1, 1, 1, 0} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 85	 Matrix_a_in:'{16, 0, 0, 0} 	 Matrix_b_in:'{1, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 95	 Matrix_a_in:'{16, 0, 0, 0} 	 Matrix_b_in:'{1, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 105	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 115	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{10, 10, 10, 10} 	 valid_in: 0 	 valid_out: 1
+time: 125	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{26, 26, 26, 26} 	 valid_in: 0 	 valid_out: 1
+time: 135	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{42, 42, 42, 42} 	 valid_in: 0 	 valid_out: 1
+time: 145	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 1
+time: 155	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 0
+time: 165	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 0
+time: 175	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 0
+time: 185	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 0
+time: 195	 Matrix_a_in:'{0, 0, 0, 0} 	 Matrix_b_in:'{0, 0, 0, 0} 	 Matrix_c_out:'{58, 58, 58, 58} 	 valid_in: 0 	 valid_out: 0
+
+Simulation started at time 0
+time: 5	 Matrix_a_in:'{x, x, x, x, x} 	 Matrix_b_in:'{x, x, x, x, x} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 15	 Matrix_a_in:'{x, x, x, x, x} 	 Matrix_b_in:'{x, x, x, x, x} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+Test case 3: 5x5 Matrix Multiplication executed
+time: 25	 Matrix_a_in:'{0, 0, 0, 0, 1} 	 Matrix_b_in:'{0, 0, 0, 0, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 35	 Matrix_a_in:'{0, 0, 0, 0, 1} 	 Matrix_b_in:'{0, 0, 0, 0, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 45	 Matrix_a_in:'{0, 0, 11, 7, 3} 	 Matrix_b_in:'{0, 0, 3, 2, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 55	 Matrix_a_in:'{0, 0, 11, 7, 3} 	 Matrix_b_in:'{0, 0, 3, 2, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 65	 Matrix_a_in:'{21, 17, 13, 9, 5} 	 Matrix_b_in:'{5, 4, 3, 2, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 75	 Matrix_a_in:'{21, 17, 13, 9, 5} 	 Matrix_b_in:'{5, 4, 3, 2, 1} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 85	 Matrix_a_in:'{23, 19, 15, 0, 0} 	 Matrix_b_in:'{5, 4, 3, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 95	 Matrix_a_in:'{23, 19, 15, 0, 0} 	 Matrix_b_in:'{5, 4, 3, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 105	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 115	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 125	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{0, 0, 0, 0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 135	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{15, 30, 45, 60, 75} 	 valid_in: 0 	 valid_out: 1
+time: 145	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{40, 80, 120, 160, 200} 	 valid_in: 0 	 valid_out: 1
+time: 155	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{65, 130, 195, 260, 325} 	 valid_in: 0 	 valid_out: 1
+time: 165	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{90, 180, 270, 360, 450} 	 valid_in: 0 	 valid_out: 1
+time: 175	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{115, 230, 345, 460, 575} 	 valid_in: 0 	 valid_out: 1
+time: 185	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{115, 230, 345, 460, 575} 	 valid_in: 0 	 valid_out: 0
+time: 195	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{115, 230, 345, 460, 575} 	 valid_in: 0 	 valid_out: 0
+time: 205	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{115, 230, 345, 460, 575} 	 valid_in: 0 	 valid_out: 0
+time: 215	 Matrix_a_in:'{25, 0, 0, 0, 0} 	 Matrix_b_in:'{5, 0, 0, 0, 0} 	 Matrix_c_out:'{115, 230, 345, 460, 575} 	 valid_in: 0 	 valid_out: 0
+
+Simulation started at time 0
+time: 5	 Matrix_a_in:'{x, x} 	 Matrix_b_in:'{x, x} 	 Matrix_c_out:'{0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 15	 Matrix_a_in:'{x, x} 	 Matrix_b_in:'{x, x} 	 Matrix_c_out:'{0, 0} 	 valid_in: 0 	 valid_out: 0
+Test case 4: 2x2 Matrix Multiplication executed
+time: 25	 Matrix_a_in:'{0, 6} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 35	 Matrix_a_in:'{0, 6} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 45	 Matrix_a_in:'{4, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 55	 Matrix_a_in:'{4, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{0, 0} 	 valid_in: 1 	 valid_out: 0
+time: 65	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{0, 0} 	 valid_in: 0 	 valid_out: 0
+time: 75	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{2, 6} 	 valid_in: 0 	 valid_out: 1
+time: 85	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 1
+time: 95	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 105	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 115	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 125	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 135	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 145	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
+time: 155	 Matrix_a_in:'{0, 0} 	 Matrix_b_in:'{0, 0} 	 Matrix_c_out:'{4, 3} 	 valid_in: 0 	 valid_out: 0
